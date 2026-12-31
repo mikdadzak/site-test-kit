@@ -1,0 +1,16 @@
+{
+  "name": "site-test-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One Playwright test kit for many websites: browsers, accessibility, links, load and security",
+  "type": "module",
+  "license": "MIT",
+  "author": "mikdadzak",
+  "scripts": {
+    "test": "SITE=example TARGET=local playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "1.65.1"
+  }
+}
